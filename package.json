@@ -1,0 +1,23 @@
+{
+  "name": "planb",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "node scripts/deploy.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "tsx --test tests/api.test.ts",
+    "dev": "tsx scripts/local.ts"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "tailwindcss": "4.3.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "@types/node": "^22"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
